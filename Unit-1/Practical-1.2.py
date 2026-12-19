@@ -5,7 +5,7 @@
 
 
 
-# Text Forensics & Password Policy Auditor Strings, Slicing, Methods & Conditional Logic
+# Que : Text Forensics & Password Policy Auditor Strings, Slicing, Methods & Conditional Logic
 
 
 text = input("Enter paragraph: ")
